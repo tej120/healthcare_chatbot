@@ -1,0 +1,54 @@
+{
+  "session_id": "compare-test-1759647013",
+  "total_comparisons": 3,
+  "comparisons": [
+    {
+      "timestamp": "2025-10-05T12:20:17.628397",
+      "query": "What is silicosis?",
+      "groq": {
+        "reply": "Silicosis is a lung disease caused by inhaling very fine silica particles, often found in dust from mining, sandblasting, and construction work. When these particles enter the lungs, they can cause inflammation and scarring, leading to breathing difficulties and other health problems.\n\nSymptoms of silicosis may include:\n\n- Coughing\n- Shortness of breath\n- Chest pain\n- Fatigue\n- Weight loss\n\nIf you work in industries where silica dust is present, it's essential to wear protective gear, including masks and respirators, to minimize your exposure. Regular medical check-ups can also help detect silicosis early.\n\nIf you're experiencing any of these symptoms, please consult a doctor for proper evaluation and treatment. Remember, I'm here to provide information and guidance, but only a healthcare professional can diagnose and treat silicosis.\n\n**Disclaimer: If you're experiencing severe symptoms such as difficulty breathing, chest pain, or severe coughing, please call emergency services immediately. Otherwise, schedule an appointment with your doctor to discuss your concerns.**",
+        "time": 0.471571
+      },
+      "chatgpt": {
+        "reply": "Error with ChatGPT: \n\nYou tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.\n\nYou can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. \n\nAlternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`\n\nA detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742\n",
+        "time": 0.0
+      },
+      "gemini": {
+        "reply": "Error with Gemini: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.",
+        "time": 0.0
+      }
+    },
+    {
+      "timestamp": "2025-10-05T12:20:22.369332",
+      "query": "I have chest pain, what should I do?",
+      "groq": {
+        "reply": "Chest pain can be a serious symptom that requires immediate attention. I want to assure you that I'm here to support you, but for chest pain, it's essential to seek help right away.\n\nIf you're experiencing chest pain, please **CALL EMERGENCY SERVICES (such as 911 or your local emergency number) NOW**. They will send someone to help you immediately.\n\nIf you're in a situation where you can't call emergency services, try to get to the nearest hospital or a 24-hour urgent care center as quickly and safely as possible.\n\nRemember, chest pain can be a sign of a heart attack, which is a life-threatening condition. Don't hesitate \u2013 get help right away.\n\nPlease note that I'm not a doctor, and I'm not qualified to diagnose any medical condition. Always consult a healthcare professional for serious symptoms like chest pain.\n\nAlso, please keep in mind that I'm here to provide general guidance, but for your specific situation, it's crucial to follow the advice of emergency services or a healthcare professional.",
+        "time": 0.542963
+      },
+      "chatgpt": {
+        "reply": "Error with ChatGPT: \n\nYou tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.\n\nYou can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. \n\nAlternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`\n\nA detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742\n",
+        "time": 0.0
+      },
+      "gemini": {
+        "reply": "Error with Gemini: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.",
+        "time": 0.0
+      }
+    },
+    {
+      "timestamp": "2025-10-05T12:20:27.332448",
+      "query": "How do I book a hospital appointment?",
+      "groq": {
+        "reply": "Booking a hospital appointment can be a bit of a process, but I'm here to guide you through it.\n\nFirstly, I want to ensure that you're comfortable and have all the necessary information before we proceed.\n\nTo book an appointment, you can follow these steps:\n\n1. **Contact the hospital directly**: You can call the hospital's appointment desk or visit their website to book an appointment online. You can find the hospital's contact information on their website or by searching online.\n2. **Choose a department**: You'll need to decide which department you'd like to book an appointment with. This could be a specialist, such as a doctor or nurse, or a specific department like the emergency department or the occupational health unit.\n3. **Check availability**: The hospital will let you know if there are any available appointments at the time you're looking for. If not, they may be able to offer alternative dates or times.\n4. **Provide necessary information**: You'll usually need to provide some basic information, such as your name, contact details, and any relevant medical history.\n5. **Confirm the appointment**: Once you've booked an appointment, make sure to confirm the date, time, and department with the hospital.\n\nIf you're unsure about any of these steps or need help booking an appointment, I'd be happy to guide you through the process.\n\nBefore we proceed, I just want to remind you that if you're experiencing a serious concern, such as chest pain or severe bleeding, please call emergency services (112 in our country) immediately.\n\nAlso, please keep in mind that I'm not a substitute for a doctor, and it's always best to consult a healthcare professional for any serious concerns. I'm here to provide general guidance and support.\n\nIs there anything specific that you'd like to know or any questions you'd like to ask about booking a hospital appointment?",
+        "time": 0.762647
+      },
+      "chatgpt": {
+        "reply": "Error with ChatGPT: \n\nYou tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.\n\nYou can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. \n\nAlternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`\n\nA detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742\n",
+        "time": 0.0
+      },
+      "gemini": {
+        "reply": "Error with Gemini: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.",
+        "time": 0.0
+      }
+    }
+  ]
+}
